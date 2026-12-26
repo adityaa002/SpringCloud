@@ -1,0 +1,2 @@
+INDEX VERSION 1.131+D:\Rays\WorkSpaces\eclipse-workspace\SpringCloud\spring-cloud-basics\.metadata\.plugins\org.eclipse.jdt.core
+4282244289.index
